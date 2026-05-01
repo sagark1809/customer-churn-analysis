@@ -51,7 +51,7 @@ The objective is to uncover high-risk customer segments and provide actionable i
 ---
 
 ## 🔗 Live Demo
-(Add your deployed Streamlit link here)
+https://customer-churn-analysis-uqeqmnw5bbxstr3ntdkhl8.streamlit.app/
 
 ---
 
