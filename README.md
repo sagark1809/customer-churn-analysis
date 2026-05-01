@@ -50,4 +50,10 @@ The objective is to uncover high-risk customer segments and provide actionable i
 
 ---
 
+## 🔗 Live Demo
+(Add your deployed Streamlit link here)
 
+---
+
+## 🎯 Business Impact
+This project enables data-driven customer retention strategies by identifying churn drivers and high-risk segments, helping reduce revenue leakage.
